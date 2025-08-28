@@ -1,0 +1,12 @@
+```python
+import random
+
+names = ['Alice', 'Bob', 'Charlie', 'David', 'Eve']
+score = {} 
+
+for name in names:
+    score[name] = random.randint(0, 100)
+
+winner = max(score, key=score.get)
+print(f'The winner is {winner} with a score of {score[winner]}')
+```
